@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Pastel Floral Links</title>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Quicksand', sans-serif;
+        }
+
+        body {
+            background: #fff0f3;
+            background-image: url('https://www.transparenttextures.com/patterns/floral-nice.png'); 
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.95);
+            width: 100%;
+            max-width: 400px;
+            padding: 40px 30px;
+            border-radius: 40px;
+            box-shadow: 0 15px 35px rgba(255, 154, 162, 0.2);
+            text-align: center;
+            border: 5px solid #fff;
+        }
+
+        .yara-jpg {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 5px solid #ffb7c5;
+            margin-bottom: 15px;
+            object-fit: cover;
+            display: inline-block;
+        }
+
+        h1 { color: #d04e6e; font-size: 1.8rem; margin-bottom: 5px; }
+        .bio { color: #8a5a65; font-size: 0.95rem; margin-bottom: 30px; }
+
+        .links-container {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .link-card {
+            text-decoration: none;
+            padding: 16px;
+            border-radius: 50px;
+            font-weight: 600;
+            transition: 0.3s;
+            color: white;
+            letter-spacing: 0.5px;
+        }
+
+        .link-card:hover { transform: translateY(-3px); box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+
+        .github { background-color: #a2d2ff; }
+        .linkedin { background-color: #bde0fe; }
+        .instagram { background-color: #cdb4db; }
+        .connect { background-color: #ffafcc; }
+
+        .featured-section {
+            margin-top: 35px;
+            background: #fff9fa;
+            padding: 20px;
+            border-radius: 25px;
+            border: 2px dashed #ffc2d1;
+        }
+
+        .featured-section h3 { font-size: 1rem; color: #d04e6e; margin-bottom: 15px; }
+
+        .video-wrapper {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            border-radius: 15px;
+        }
+
+        .video-wrapper iframe {
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+        }
+
+        footer { margin-top: 30px; font-size: 0.85rem; color: #e75875; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="profile-header">
+            <img src="yara.jpg" alt="Profile" class="yara-jpg">
+            <h1>haloo ini chayya 🌸</h1>
+            <p class="bio">Suka Makan | Healing | Gratisan!</p>
+        </div>
+
+<div class="links-container">
+    <a href="https://github.com/chayyarra" class="link-card github" target="_blank">
+        GitHub
+    </a>
+    <a href="https://www.linkedin.com/in/chayyarra-igda" class="link-card linkedin" target="_blank">
+        LinkedIn
+    </a>
+    <a href="https://instagram.com/chayya_igda" class="link-card instagram" target="_blank">
+        Instagram
+    </a>
+    <a href="mailto:chayya.igda.897@gmail.com" class="link-card connect">
+        Connect Yuk ✨
+    </a>
+</div>
+
+        <div class="featured-section">
+            <h3>🎬 Favorite Clip</h3>
+            <div class="video-wrapper">
+            <iframe src="https://www.youtube.com/embed/76KhVxxEf6M" frameborder="0" allowfullscreen></iframe>
+            </div>
+            <p style="margin-top: 10px; font-size: 0.8rem; color: #8a5a65;">Jangan lupa bernafas!!</p>
+        </div>
+
+        <footer>
+            <p>Semangat Semangat Semangaat 🌷✨</p>
+        </footer>
+    </div>
+
+</body>
+</html>
